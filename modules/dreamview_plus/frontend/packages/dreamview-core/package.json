@@ -24,7 +24,7 @@
         "eventemitter3": "^5.0.1",
         "flatted": "^3.2.7",
         "immer": "^10.0.2",
-        "jsonpath-plus": "^9.0.0",
+        "jsonpath-plus": "^10.4.0",
         "lodash": "^4.17.21",
         "lru-cache": "^10.2.2",
         "mac-scrollbar": "^0.10.7",
